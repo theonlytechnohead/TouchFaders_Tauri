@@ -3,43 +3,48 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="stylesheet" href="styles.css" />
-        <title>Tauri App</title>
+        <link rel="stylesheet" href="layout.css" />
+        <link rel="stylesheet" href="gloss.css" />
+        <title>TouchFaders Tauri</title>
         <script type="module" src="/main.js" defer></script>
     </head>
 
     <body>
-        <main class="container">
-            <h1>TouchFaders Tauri</h1>
+        <aside>
+            <section>
+                <h1>TouchFaders Tauri</h1>
+                <h2>No mixer selected</h2>
+                <p>Run discovery first.</p>
+            </section>
+        </aside>
 
-            <div class="row">
-                <a href="https://tauri.app" target="_blank">
-                    <img
-                        src="/assets/tauri.svg"
-                        class="logo tauri"
-                        alt="Tauri logo"
-                    />
-                </a>
-                <a
-                    href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-                    target="_blank"
-                >
-                    <img
-                        src="/assets/javascript.svg"
-                        class="logo vanilla"
-                        alt="JavaScript logo"
-                    />
-                </a>
-            </div>
-            <p>
-                Click on the TouchFaders logo to learn more about the framework
-            </p>
+        <aside>
+            <section>
+                <h2>This is another section</h2>
+                <p>It also has content.</p>
+            </section>
+            <section>
+                <p>It also has content.</p>
+                <h2>This is another section</h2>
+            </section>
+        </aside>
 
-            <form class="row" id="greet-form">
-                <input id="greet-input" placeholder="Enter a name..." />
-                <button type="submit">Greet</button>
-            </form>
-            <p id="greet-msg"></p>
-        </main>
+        <aside>
+            <section>
+                <button onclick="window.location = 'discovery'">
+                    Discover
+                </button>
+            </section>
+        </aside>
+
+        <aside>
+            <section>
+                <form class="row" id="greet-form">
+                    <input id="greet-input" placeholder="Enter a name..." />
+                    <button type="submit">Greet</button>
+                </form>
+                <p id="greet-msg"></p>
+            </section>
+        </aside>
     </body>
 </html>

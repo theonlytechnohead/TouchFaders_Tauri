@@ -1,6 +1,9 @@
 // Learn more about Tauri commands at https://tauri.app/develop/calling-rust/
 #[tauri::command]
 fn greet(name: &str) -> String {
+    if (name.len() == 0) {
+        return String::new();
+    }
     format!("Hello, {}! You've been greeted from Rust!", name)
 }
 

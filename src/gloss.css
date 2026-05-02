@@ -1,0 +1,92 @@
+:root {
+    --scheme: light;
+
+    --text: #333;
+    --body: white;
+    --background: #cfcfcf;
+    --accent: #00aeff;
+
+    color-scheme: var(--scheme);
+    background-color: var(--background);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --scheme: dark;
+
+        --text: #fff;
+        --body: #333;
+        --background: #121212;
+    }
+}
+
+body {
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+}
+
+section {
+    background-color: var(--body);
+    border-radius: 1em;
+
+    border: 1px solid var(--accent);
+    box-shadow: inset 0 0 0.6em -0.3em var(--accent);
+}
+
+button {
+    cursor: pointer;
+    border-radius: 1em;
+    border: none;
+    background-color: var(--body);
+
+    box-shadow: inset 0 0 1em -0.25em var(--accent);
+
+    transition-property: box-shadow, background-color;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+}
+
+button:hover {
+    box-shadow: inset 0 0 1em 0.25em var(--accent);
+}
+
+button:active {
+    transition-duration: 0s;
+
+    box-shadow: inset 0 0 1em 1.25em var(--accent);
+
+    background-color: color-mix(in oklab, var(--accent) 50%, var(--body) 50%);
+}
+
+input {
+    border-radius: 1em;
+    border: none;
+    background-color: var(--body);
+
+    box-shadow: inset 0 0 1em -0.25em var(--accent);
+
+    transition-property: box-shadow, background-color;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+}
+
+input:hover {
+    box-shadow: inset 0 0 1em 0.25em var(--accent);
+}
+
+input:active {
+    transition-duration: 0s;
+
+    box-shadow: inset 0 0 0 0 var(--accent);
+
+    background-color: var(--accent);
+}
+
+input:focus-within {
+    box-shadow: inset 0 0 0.75em 0.25em var(--accent);
+}
